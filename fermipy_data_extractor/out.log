@@ -1,0 +1,4288 @@
+2026-03-22 16:00:07 INFO    GTAnalysis.__init__(): 
+--------------------------------------------------------------------------------
+fermipy version 1.4.0 
+ScienceTools version 2.2.0
+2026-03-22 16:00:07 DEBUG   GTAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+components:
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  selection:
+    evtype: 16
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  selection:
+    evtype: 32
+curvature:
+  Index2: 0.6667
+  free_Index2: false
+data:
+  cacheft1: true
+  evfile: ./raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ./raw_fermi_data_15years/spacecraft.fits
+extension:
+  fit_ebin: false
+  fit_position: false
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  make_tsmap: true
+  psf_scale_fn: null
+  reoptimize: false
+  save_model_map: false
+  spatial_model: RadialGaussian
+  sqrt_ts_threshold: null
+  tsmap_fitter: tsmap
+  update: false
+  width: []
+  width_max: 1.0
+  width_min: 0.01
+  width_nstep: 21
+  write_fits: true
+  write_npy: true
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: null
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+lightcurve:
+  binsz: 86400.0
+  free_background: false
+  free_params: []
+  free_radius: null
+  free_sources: []
+  make_plots: false
+  max_free_sources: 5
+  multithread: false
+  nbins: null
+  nthread: null
+  outdir: null
+  save_bin_data: true
+  shape_ts_threshold: 16.0
+  systematic: 0.02
+  time_bins: []
+  use_local_ltcube: true
+  use_scaled_srcmap: false
+  write_fits: true
+  write_npy: true
+localize:
+  dtheta_max: 0.5
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  nstep: 5
+  tsmap_fitter: tsmap
+  update: true
+  write_fits: true
+  write_npy: true
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+mc:
+  seed: null
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff: []
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+optimizer:
+  init_lambda: 0.0001
+  max_iter: 100
+  min_fit_quality: 2
+  optimizer: MINUIT
+  retries: 3
+  tol: 0.001
+  verbosity: 0
+plotting:
+  catalogs: []
+  cmap: magma
+  cmap_resid: RdBu_r
+  figsize:
+  - 8.0
+  - 6.0
+  format: png
+  graticule_radii: []
+  interactive: false
+  label_ts_threshold: 0.0
+  loge_bounds: []
+psmap:
+  chatter: 1
+  cmap: ''
+  dpix: -1
+  emax: 1000000.0
+  emin: 100.0
+  fixedradius: -1.0
+  ipix: -1
+  jpix: -1
+  make_plots: false
+  maxpoissoncount: 100.0
+  mmap: ''
+  nbinloge: 20
+  nbinpdf: 50
+  outfile: ''
+  prob_epsilon: 1.0e-07
+  psfpar0: 4.0
+  psfpar0lst: ''
+  psfpar1: 100.0
+  psfpar2: 0.9
+  psfpar3: 0.1
+  scaleaxis: 20.0
+  wmap: ''
+  write_fits: true
+residmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  model: {}
+  use_weights: false
+  write_fits: true
+  write_npy: true
+roiopt:
+  max_free_sources: 5
+  npred_frac: 0.95
+  npred_threshold: 1.0
+  shape_ts_threshold: 25.0
+  skip: []
+sed:
+  bin_index: 2.0
+  cov_scale: 3.0
+  free_background: false
+  free_pars: []
+  free_radius: null
+  make_plots: false
+  ul_confidence: 0.95
+  ul_ts_threshold: 4.0
+  use_local_index: false
+  write_fits: true
+  write_npy: true
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: null
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: null
+  logemin: null
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: null
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+sourcefind:
+  free_params: []
+  max_iter: 5
+  min_separation: 1.0
+  model: {}
+  multithread: false
+  nthread: null
+  sources_per_iter: 4
+  sqrt_ts_threshold: 5.0
+  tsmap_fitter: tsmap
+tscube:
+  cov_scale: -1.0
+  cov_scale_bb: -1.0
+  do_sed: true
+  exclude: []
+  init_lambda: 0.0
+  max_iter: 30
+  model: {}
+  nnorm: 10
+  norm_sigma: 5.0
+  remake_test_source: false
+  st_scan_level: 0
+  tol: 0.001
+  tol_type: 0
+tsmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  max_kernel_radius: 3.0
+  model: {}
+  multithread: false
+  nthread: null
+  write_fits: true
+  write_npy: true
+
+2026-03-22 16:00:07 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 00
+2026-03-22 16:00:07 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:00:07 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: ./raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ./raw_fermi_data_15years/spacecraft.fits
+file_suffix: _00
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '00'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 16
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:00:07 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 01
+2026-03-22 16:00:07 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:00:07 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: ./raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ./raw_fermi_data_15years/spacecraft.fits
+file_suffix: _01
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '01'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 32
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:00:07 INFO    GTAnalysis.setup(): Running setup.
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.setup(): Running setup for component 00
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): Running gtselect.
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtselect infile=./raw_fermi_data_15years/events.txt outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits ra=83.63 dec=22.01 rad=14.642135623730951 tmin=239557417.0 tmax=712921417.0 emin=3981.0717055349733 emax=2511886.4315095823 zmin=0.0 zmax=105.0 evclass=256 evtype=16 convtype=-1 phasemin=0.0 phasemax=1.0 evtable="EVENTS" chatter=3 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): This is gtselect version HEAD
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): Caught St13runtime_error at the top level: File not found: ./raw_fermi_data_15years/events.txt
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtselect. Execution time: 0.13 s
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): Running gtmktime.
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtmktime scfile=./raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" filter="DATA_QUAL>0 && LAT_CONFIG==1" roicut=no evfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits evtable="EVENTS" outfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_filtered_00.fits" apply_filter=yes overwrite=no header_obstimes=yes tstart=0.0 tstop=0.0 gtifile="default" chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtmktime. Execution time: 0.11 s
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): Running gtltcube.
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtltcube evfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits" evtable="EVENTS" scfile=./raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits dcostheta=0.025 binsz=1.0 phibins=0 tmin=0.0 tmax=0.0 file_version="1" zmin=0.0 zmax=105.0 chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): Caught St13runtime_error at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:00:07 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtltcube. Execution time: 0.12 s
+2026-03-22 16:00:07 DEBUG   GTBinnedAnalysis.setup(): Loading LT Cube /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits
+2026-03-22 16:02:21 INFO    GTAnalysis.__init__(): 
+--------------------------------------------------------------------------------
+fermipy version 1.4.0 
+ScienceTools version 2.2.0
+2026-03-22 16:02:21 DEBUG   GTAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+components:
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  selection:
+    evtype: 16
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  selection:
+    evtype: 32
+curvature:
+  Index2: 0.6667
+  free_Index2: false
+data:
+  cacheft1: true
+  evfile: ../raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ../raw_fermi_data_15years/spacecraft.fits
+extension:
+  fit_ebin: false
+  fit_position: false
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  make_tsmap: true
+  psf_scale_fn: null
+  reoptimize: false
+  save_model_map: false
+  spatial_model: RadialGaussian
+  sqrt_ts_threshold: null
+  tsmap_fitter: tsmap
+  update: false
+  width: []
+  width_max: 1.0
+  width_min: 0.01
+  width_nstep: 21
+  write_fits: true
+  write_npy: true
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: null
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+lightcurve:
+  binsz: 86400.0
+  free_background: false
+  free_params: []
+  free_radius: null
+  free_sources: []
+  make_plots: false
+  max_free_sources: 5
+  multithread: false
+  nbins: null
+  nthread: null
+  outdir: null
+  save_bin_data: true
+  shape_ts_threshold: 16.0
+  systematic: 0.02
+  time_bins: []
+  use_local_ltcube: true
+  use_scaled_srcmap: false
+  write_fits: true
+  write_npy: true
+localize:
+  dtheta_max: 0.5
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  nstep: 5
+  tsmap_fitter: tsmap
+  update: true
+  write_fits: true
+  write_npy: true
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+mc:
+  seed: null
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff: []
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+optimizer:
+  init_lambda: 0.0001
+  max_iter: 100
+  min_fit_quality: 2
+  optimizer: MINUIT
+  retries: 3
+  tol: 0.001
+  verbosity: 0
+plotting:
+  catalogs: []
+  cmap: magma
+  cmap_resid: RdBu_r
+  figsize:
+  - 8.0
+  - 6.0
+  format: png
+  graticule_radii: []
+  interactive: false
+  label_ts_threshold: 0.0
+  loge_bounds: []
+psmap:
+  chatter: 1
+  cmap: ''
+  dpix: -1
+  emax: 1000000.0
+  emin: 100.0
+  fixedradius: -1.0
+  ipix: -1
+  jpix: -1
+  make_plots: false
+  maxpoissoncount: 100.0
+  mmap: ''
+  nbinloge: 20
+  nbinpdf: 50
+  outfile: ''
+  prob_epsilon: 1.0e-07
+  psfpar0: 4.0
+  psfpar0lst: ''
+  psfpar1: 100.0
+  psfpar2: 0.9
+  psfpar3: 0.1
+  scaleaxis: 20.0
+  wmap: ''
+  write_fits: true
+residmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  model: {}
+  use_weights: false
+  write_fits: true
+  write_npy: true
+roiopt:
+  max_free_sources: 5
+  npred_frac: 0.95
+  npred_threshold: 1.0
+  shape_ts_threshold: 25.0
+  skip: []
+sed:
+  bin_index: 2.0
+  cov_scale: 3.0
+  free_background: false
+  free_pars: []
+  free_radius: null
+  make_plots: false
+  ul_confidence: 0.95
+  ul_ts_threshold: 4.0
+  use_local_index: false
+  write_fits: true
+  write_npy: true
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: null
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: null
+  logemin: null
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: null
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+sourcefind:
+  free_params: []
+  max_iter: 5
+  min_separation: 1.0
+  model: {}
+  multithread: false
+  nthread: null
+  sources_per_iter: 4
+  sqrt_ts_threshold: 5.0
+  tsmap_fitter: tsmap
+tscube:
+  cov_scale: -1.0
+  cov_scale_bb: -1.0
+  do_sed: true
+  exclude: []
+  init_lambda: 0.0
+  max_iter: 30
+  model: {}
+  nnorm: 10
+  norm_sigma: 5.0
+  remake_test_source: false
+  st_scan_level: 0
+  tol: 0.001
+  tol_type: 0
+tsmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  max_kernel_radius: 3.0
+  model: {}
+  multithread: false
+  nthread: null
+  write_fits: true
+  write_npy: true
+
+2026-03-22 16:02:21 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 00
+2026-03-22 16:02:21 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:02:21 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: ../raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ../raw_fermi_data_15years/spacecraft.fits
+file_suffix: _00
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '00'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 16
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:02:21 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 01
+2026-03-22 16:02:21 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:02:21 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: ../raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ../raw_fermi_data_15years/spacecraft.fits
+file_suffix: _01
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '01'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 32
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:02:21 INFO    GTAnalysis.setup(): Running setup.
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.setup(): Running setup for component 00
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): Running gtselect.
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtselect infile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/evfile_00.txt outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits ra=83.63 dec=22.01 rad=14.642135623730951 tmin=239557417.0 tmax=712921417.0 emin=3981.0717055349733 emax=2511886.4315095823 zmin=0.0 zmax=105.0 evclass=256 evtype=16 convtype=-1 phasemin=0.0 phasemax=1.0 evtable="EVENTS" chatter=3 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): This is gtselect version HEAD
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/raw_fermi_data_15years/L2602050502230FC9C93566_PH00.fits
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtselect. Execution time: 0.08 s
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): Running gtmktime.
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtmktime scfile=../raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" filter="DATA_QUAL>0 && LAT_CONFIG==1" roicut=no evfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits evtable="EVENTS" outfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_filtered_00.fits" apply_filter=yes overwrite=no header_obstimes=yes tstart=0.0 tstop=0.0 gtifile="default" chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtmktime. Execution time: 0.07 s
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): Running gtltcube.
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtltcube evfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits" evtable="EVENTS" scfile=../raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits dcostheta=0.025 binsz=1.0 phibins=0 tmin=0.0 tmax=0.0 file_version="1" zmin=0.0 zmax=105.0 chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): Caught St13runtime_error at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:02:21 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtltcube. Execution time: 0.12 s
+2026-03-22 16:02:21 DEBUG   GTBinnedAnalysis.setup(): Loading LT Cube /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits
+2026-03-22 16:04:01 INFO    GTAnalysis.__init__(): 
+--------------------------------------------------------------------------------
+fermipy version 1.4.0 
+ScienceTools version 2.2.0
+2026-03-22 16:04:01 DEBUG   GTAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+components:
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  selection:
+    evtype: 16
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  selection:
+    evtype: 32
+curvature:
+  Index2: 0.6667
+  free_Index2: false
+data:
+  cacheft1: true
+  evfile: ../raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ../raw_fermi_data_15years/spacecraft.fits
+extension:
+  fit_ebin: false
+  fit_position: false
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  make_tsmap: true
+  psf_scale_fn: null
+  reoptimize: false
+  save_model_map: false
+  spatial_model: RadialGaussian
+  sqrt_ts_threshold: null
+  tsmap_fitter: tsmap
+  update: false
+  width: []
+  width_max: 1.0
+  width_min: 0.01
+  width_nstep: 21
+  write_fits: true
+  write_npy: true
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: null
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+lightcurve:
+  binsz: 86400.0
+  free_background: false
+  free_params: []
+  free_radius: null
+  free_sources: []
+  make_plots: false
+  max_free_sources: 5
+  multithread: false
+  nbins: null
+  nthread: null
+  outdir: null
+  save_bin_data: true
+  shape_ts_threshold: 16.0
+  systematic: 0.02
+  time_bins: []
+  use_local_ltcube: true
+  use_scaled_srcmap: false
+  write_fits: true
+  write_npy: true
+localize:
+  dtheta_max: 0.5
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  nstep: 5
+  tsmap_fitter: tsmap
+  update: true
+  write_fits: true
+  write_npy: true
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+mc:
+  seed: null
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff: []
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+optimizer:
+  init_lambda: 0.0001
+  max_iter: 100
+  min_fit_quality: 2
+  optimizer: MINUIT
+  retries: 3
+  tol: 0.001
+  verbosity: 0
+plotting:
+  catalogs: []
+  cmap: magma
+  cmap_resid: RdBu_r
+  figsize:
+  - 8.0
+  - 6.0
+  format: png
+  graticule_radii: []
+  interactive: false
+  label_ts_threshold: 0.0
+  loge_bounds: []
+psmap:
+  chatter: 1
+  cmap: ''
+  dpix: -1
+  emax: 1000000.0
+  emin: 100.0
+  fixedradius: -1.0
+  ipix: -1
+  jpix: -1
+  make_plots: false
+  maxpoissoncount: 100.0
+  mmap: ''
+  nbinloge: 20
+  nbinpdf: 50
+  outfile: ''
+  prob_epsilon: 1.0e-07
+  psfpar0: 4.0
+  psfpar0lst: ''
+  psfpar1: 100.0
+  psfpar2: 0.9
+  psfpar3: 0.1
+  scaleaxis: 20.0
+  wmap: ''
+  write_fits: true
+residmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  model: {}
+  use_weights: false
+  write_fits: true
+  write_npy: true
+roiopt:
+  max_free_sources: 5
+  npred_frac: 0.95
+  npred_threshold: 1.0
+  shape_ts_threshold: 25.0
+  skip: []
+sed:
+  bin_index: 2.0
+  cov_scale: 3.0
+  free_background: false
+  free_pars: []
+  free_radius: null
+  make_plots: false
+  ul_confidence: 0.95
+  ul_ts_threshold: 4.0
+  use_local_index: false
+  write_fits: true
+  write_npy: true
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: null
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: null
+  logemin: null
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: null
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+sourcefind:
+  free_params: []
+  max_iter: 5
+  min_separation: 1.0
+  model: {}
+  multithread: false
+  nthread: null
+  sources_per_iter: 4
+  sqrt_ts_threshold: 5.0
+  tsmap_fitter: tsmap
+tscube:
+  cov_scale: -1.0
+  cov_scale_bb: -1.0
+  do_sed: true
+  exclude: []
+  init_lambda: 0.0
+  max_iter: 30
+  model: {}
+  nnorm: 10
+  norm_sigma: 5.0
+  remake_test_source: false
+  st_scan_level: 0
+  tol: 0.001
+  tol_type: 0
+tsmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  max_kernel_radius: 3.0
+  model: {}
+  multithread: false
+  nthread: null
+  write_fits: true
+  write_npy: true
+
+2026-03-22 16:04:01 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 00
+2026-03-22 16:04:01 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:04:01 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: ../raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ../raw_fermi_data_15years/spacecraft.fits
+file_suffix: _00
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '00'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 16
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:04:01 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 01
+2026-03-22 16:04:01 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:04:01 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: ../raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ../raw_fermi_data_15years/spacecraft.fits
+file_suffix: _01
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '01'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 32
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:04:01 INFO    GTAnalysis.setup(): Running setup.
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.setup(): Running setup for component 00
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): Running gtselect.
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtselect infile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/evfile_00.txt outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits ra=83.63 dec=22.01 rad=14.642135623730951 tmin=239557417.0 tmax=712921417.0 emin=3981.0717055349733 emax=2511886.4315095823 zmin=0.0 zmax=105.0 evclass=256 evtype=16 convtype=-1 phasemin=0.0 phasemax=1.0 evtable="EVENTS" chatter=3 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): This is gtselect version HEAD
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/raw_fermi_data_15years/L2602050502230FC9C93566_PH00.fits
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtselect. Execution time: 0.07 s
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): Running gtmktime.
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtmktime scfile=../raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" filter="DATA_QUAL>0 && LAT_CONFIG==1" roicut=no evfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits evtable="EVENTS" outfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_filtered_00.fits" apply_filter=yes overwrite=no header_obstimes=yes tstart=0.0 tstop=0.0 gtifile="default" chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtmktime. Execution time: 0.13 s
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): Running gtltcube.
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtltcube evfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits" evtable="EVENTS" scfile=../raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits dcostheta=0.025 binsz=1.0 phibins=0 tmin=0.0 tmax=0.0 file_version="1" zmin=0.0 zmax=105.0 chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): Caught St13runtime_error at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:04:01 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtltcube. Execution time: 0.10 s
+2026-03-22 16:04:01 DEBUG   GTBinnedAnalysis.setup(): Loading LT Cube /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits
+2026-03-22 16:04:08 INFO    GTAnalysis.__init__(): 
+--------------------------------------------------------------------------------
+fermipy version 1.4.0 
+ScienceTools version 2.2.0
+2026-03-22 16:04:08 DEBUG   GTAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+components:
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  selection:
+    evtype: 16
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  selection:
+    evtype: 32
+curvature:
+  Index2: 0.6667
+  free_Index2: false
+data:
+  cacheft1: true
+  evfile: ../raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ../raw_fermi_data_15years/spacecraft.fits
+extension:
+  fit_ebin: false
+  fit_position: false
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  make_tsmap: true
+  psf_scale_fn: null
+  reoptimize: false
+  save_model_map: false
+  spatial_model: RadialGaussian
+  sqrt_ts_threshold: null
+  tsmap_fitter: tsmap
+  update: false
+  width: []
+  width_max: 1.0
+  width_min: 0.01
+  width_nstep: 21
+  write_fits: true
+  write_npy: true
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: null
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+lightcurve:
+  binsz: 86400.0
+  free_background: false
+  free_params: []
+  free_radius: null
+  free_sources: []
+  make_plots: false
+  max_free_sources: 5
+  multithread: false
+  nbins: null
+  nthread: null
+  outdir: null
+  save_bin_data: true
+  shape_ts_threshold: 16.0
+  systematic: 0.02
+  time_bins: []
+  use_local_ltcube: true
+  use_scaled_srcmap: false
+  write_fits: true
+  write_npy: true
+localize:
+  dtheta_max: 0.5
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  nstep: 5
+  tsmap_fitter: tsmap
+  update: true
+  write_fits: true
+  write_npy: true
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+mc:
+  seed: null
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff: []
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+optimizer:
+  init_lambda: 0.0001
+  max_iter: 100
+  min_fit_quality: 2
+  optimizer: MINUIT
+  retries: 3
+  tol: 0.001
+  verbosity: 0
+plotting:
+  catalogs: []
+  cmap: magma
+  cmap_resid: RdBu_r
+  figsize:
+  - 8.0
+  - 6.0
+  format: png
+  graticule_radii: []
+  interactive: false
+  label_ts_threshold: 0.0
+  loge_bounds: []
+psmap:
+  chatter: 1
+  cmap: ''
+  dpix: -1
+  emax: 1000000.0
+  emin: 100.0
+  fixedradius: -1.0
+  ipix: -1
+  jpix: -1
+  make_plots: false
+  maxpoissoncount: 100.0
+  mmap: ''
+  nbinloge: 20
+  nbinpdf: 50
+  outfile: ''
+  prob_epsilon: 1.0e-07
+  psfpar0: 4.0
+  psfpar0lst: ''
+  psfpar1: 100.0
+  psfpar2: 0.9
+  psfpar3: 0.1
+  scaleaxis: 20.0
+  wmap: ''
+  write_fits: true
+residmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  model: {}
+  use_weights: false
+  write_fits: true
+  write_npy: true
+roiopt:
+  max_free_sources: 5
+  npred_frac: 0.95
+  npred_threshold: 1.0
+  shape_ts_threshold: 25.0
+  skip: []
+sed:
+  bin_index: 2.0
+  cov_scale: 3.0
+  free_background: false
+  free_pars: []
+  free_radius: null
+  make_plots: false
+  ul_confidence: 0.95
+  ul_ts_threshold: 4.0
+  use_local_index: false
+  write_fits: true
+  write_npy: true
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: null
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: null
+  logemin: null
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: null
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+sourcefind:
+  free_params: []
+  max_iter: 5
+  min_separation: 1.0
+  model: {}
+  multithread: false
+  nthread: null
+  sources_per_iter: 4
+  sqrt_ts_threshold: 5.0
+  tsmap_fitter: tsmap
+tscube:
+  cov_scale: -1.0
+  cov_scale_bb: -1.0
+  do_sed: true
+  exclude: []
+  init_lambda: 0.0
+  max_iter: 30
+  model: {}
+  nnorm: 10
+  norm_sigma: 5.0
+  remake_test_source: false
+  st_scan_level: 0
+  tol: 0.001
+  tol_type: 0
+tsmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  max_kernel_radius: 3.0
+  model: {}
+  multithread: false
+  nthread: null
+  write_fits: true
+  write_npy: true
+
+2026-03-22 16:04:08 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 00
+2026-03-22 16:04:08 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:04:08 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: ../raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ../raw_fermi_data_15years/spacecraft.fits
+file_suffix: _00
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '00'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 16
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:04:08 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 01
+2026-03-22 16:04:08 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:04:08 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: ../raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: ../raw_fermi_data_15years/spacecraft.fits
+file_suffix: _01
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '01'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 32
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:04:08 INFO    GTAnalysis.setup(): Running setup.
+2026-03-22 16:04:08 INFO    GTBinnedAnalysis.setup(): Running setup for component 00
+2026-03-22 16:04:08 INFO    GTBinnedAnalysis.run_gtapp(): Running gtselect.
+2026-03-22 16:04:08 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtselect infile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/evfile_00.txt outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits ra=83.63 dec=22.01 rad=14.642135623730951 tmin=239557417.0 tmax=712921417.0 emin=3981.0717055349733 emax=2511886.4315095823 zmin=0.0 zmax=105.0 evclass=256 evtype=16 convtype=-1 phasemin=0.0 phasemax=1.0 evtable="EVENTS" chatter=3 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:04:09 INFO    GTBinnedAnalysis.run_gtapp(): This is gtselect version HEAD
+2026-03-22 16:04:09 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/raw_fermi_data_15years/L2602050502230FC9C93566_PH00.fits
+2026-03-22 16:04:09 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtselect. Execution time: 0.06 s
+2026-03-22 16:04:09 INFO    GTBinnedAnalysis.run_gtapp(): Running gtmktime.
+2026-03-22 16:04:09 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtmktime scfile=../raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" filter="DATA_QUAL>0 && LAT_CONFIG==1" roicut=no evfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits evtable="EVENTS" outfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_filtered_00.fits" apply_filter=yes overwrite=no header_obstimes=yes tstart=0.0 tstop=0.0 gtifile="default" chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:04:09 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:04:09 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtmktime. Execution time: 0.11 s
+2026-03-22 16:04:09 INFO    GTBinnedAnalysis.run_gtapp(): Running gtltcube.
+2026-03-22 16:04:09 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtltcube evfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits" evtable="EVENTS" scfile=../raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits dcostheta=0.025 binsz=1.0 phibins=0 tmin=0.0 tmax=0.0 file_version="1" zmin=0.0 zmax=105.0 chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:04:09 INFO    GTBinnedAnalysis.run_gtapp(): Caught St13runtime_error at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:04:09 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtltcube. Execution time: 0.13 s
+2026-03-22 16:04:09 DEBUG   GTBinnedAnalysis.setup(): Loading LT Cube /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits
+2026-03-22 16:06:35 INFO    GTAnalysis.__init__(): 
+--------------------------------------------------------------------------------
+fermipy version 1.4.0 
+ScienceTools version 2.2.0
+2026-03-22 16:06:35 DEBUG   GTAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+components:
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  selection:
+    evtype: 16
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  selection:
+    evtype: 32
+curvature:
+  Index2: 0.6667
+  free_Index2: false
+data:
+  cacheft1: true
+  evfile: /home/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+extension:
+  fit_ebin: false
+  fit_position: false
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  make_tsmap: true
+  psf_scale_fn: null
+  reoptimize: false
+  save_model_map: false
+  spatial_model: RadialGaussian
+  sqrt_ts_threshold: null
+  tsmap_fitter: tsmap
+  update: false
+  width: []
+  width_max: 1.0
+  width_min: 0.01
+  width_nstep: 21
+  write_fits: true
+  write_npy: true
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: null
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+lightcurve:
+  binsz: 86400.0
+  free_background: false
+  free_params: []
+  free_radius: null
+  free_sources: []
+  make_plots: false
+  max_free_sources: 5
+  multithread: false
+  nbins: null
+  nthread: null
+  outdir: null
+  save_bin_data: true
+  shape_ts_threshold: 16.0
+  systematic: 0.02
+  time_bins: []
+  use_local_ltcube: true
+  use_scaled_srcmap: false
+  write_fits: true
+  write_npy: true
+localize:
+  dtheta_max: 0.5
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  nstep: 5
+  tsmap_fitter: tsmap
+  update: true
+  write_fits: true
+  write_npy: true
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+mc:
+  seed: null
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff: []
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+optimizer:
+  init_lambda: 0.0001
+  max_iter: 100
+  min_fit_quality: 2
+  optimizer: MINUIT
+  retries: 3
+  tol: 0.001
+  verbosity: 0
+plotting:
+  catalogs: []
+  cmap: magma
+  cmap_resid: RdBu_r
+  figsize:
+  - 8.0
+  - 6.0
+  format: png
+  graticule_radii: []
+  interactive: false
+  label_ts_threshold: 0.0
+  loge_bounds: []
+psmap:
+  chatter: 1
+  cmap: ''
+  dpix: -1
+  emax: 1000000.0
+  emin: 100.0
+  fixedradius: -1.0
+  ipix: -1
+  jpix: -1
+  make_plots: false
+  maxpoissoncount: 100.0
+  mmap: ''
+  nbinloge: 20
+  nbinpdf: 50
+  outfile: ''
+  prob_epsilon: 1.0e-07
+  psfpar0: 4.0
+  psfpar0lst: ''
+  psfpar1: 100.0
+  psfpar2: 0.9
+  psfpar3: 0.1
+  scaleaxis: 20.0
+  wmap: ''
+  write_fits: true
+residmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  model: {}
+  use_weights: false
+  write_fits: true
+  write_npy: true
+roiopt:
+  max_free_sources: 5
+  npred_frac: 0.95
+  npred_threshold: 1.0
+  shape_ts_threshold: 25.0
+  skip: []
+sed:
+  bin_index: 2.0
+  cov_scale: 3.0
+  free_background: false
+  free_pars: []
+  free_radius: null
+  make_plots: false
+  ul_confidence: 0.95
+  ul_ts_threshold: 4.0
+  use_local_index: false
+  write_fits: true
+  write_npy: true
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: null
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: null
+  logemin: null
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: null
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+sourcefind:
+  free_params: []
+  max_iter: 5
+  min_separation: 1.0
+  model: {}
+  multithread: false
+  nthread: null
+  sources_per_iter: 4
+  sqrt_ts_threshold: 5.0
+  tsmap_fitter: tsmap
+tscube:
+  cov_scale: -1.0
+  cov_scale_bb: -1.0
+  do_sed: true
+  exclude: []
+  init_lambda: 0.0
+  max_iter: 30
+  model: {}
+  nnorm: 10
+  norm_sigma: 5.0
+  remake_test_source: false
+  st_scan_level: 0
+  tol: 0.001
+  tol_type: 0
+tsmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  max_kernel_radius: 3.0
+  model: {}
+  multithread: false
+  nthread: null
+  write_fits: true
+  write_npy: true
+
+2026-03-22 16:06:36 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 00
+2026-03-22 16:06:36 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:06:36 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: /home/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+file_suffix: _00
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '00'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 16
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:06:36 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 01
+2026-03-22 16:06:36 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:06:36 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: /home/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+file_suffix: _01
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '01'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 32
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:06:36 INFO    GTAnalysis.setup(): Running setup.
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.setup(): Running setup for component 00
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): Running gtselect.
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtselect infile=/home/Crab-15-years/raw_fermi_data_15years/events.txt outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits ra=83.63 dec=22.01 rad=14.642135623730951 tmin=239557417.0 tmax=712921417.0 emin=3981.0717055349733 emax=2511886.4315095823 zmin=0.0 zmax=105.0 evclass=256 evtype=16 convtype=-1 phasemin=0.0 phasemax=1.0 evtable="EVENTS" chatter=3 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): This is gtselect version HEAD
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): Caught St13runtime_error at the top level: File not found: /home/Crab-15-years/raw_fermi_data_15years/events.txt
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtselect. Execution time: 0.08 s
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): Running gtmktime.
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtmktime scfile=/home/Crab-15-years/raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" filter="DATA_QUAL>0 && LAT_CONFIG==1" roicut=no evfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits evtable="EVENTS" outfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_filtered_00.fits" apply_filter=yes overwrite=no header_obstimes=yes tstart=0.0 tstop=0.0 gtifile="default" chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtmktime. Execution time: 0.10 s
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): Running gtltcube.
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtltcube evfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits" evtable="EVENTS" scfile=/home/Crab-15-years/raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits dcostheta=0.025 binsz=1.0 phibins=0 tmin=0.0 tmax=0.0 file_version="1" zmin=0.0 zmax=105.0 chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): Caught St13runtime_error at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:06:36 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtltcube. Execution time: 0.08 s
+2026-03-22 16:06:36 DEBUG   GTBinnedAnalysis.setup(): Loading LT Cube /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits
+2026-03-22 16:09:03 INFO    GTAnalysis.__init__(): 
+--------------------------------------------------------------------------------
+fermipy version 1.4.0 
+ScienceTools version 2.2.0
+2026-03-22 16:09:03 DEBUG   GTAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+components:
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  selection:
+    evtype: 16
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  selection:
+    evtype: 32
+curvature:
+  Index2: 0.6667
+  free_Index2: false
+data:
+  cacheft1: true
+  evfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+extension:
+  fit_ebin: false
+  fit_position: false
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  make_tsmap: true
+  psf_scale_fn: null
+  reoptimize: false
+  save_model_map: false
+  spatial_model: RadialGaussian
+  sqrt_ts_threshold: null
+  tsmap_fitter: tsmap
+  update: false
+  width: []
+  width_max: 1.0
+  width_min: 0.01
+  width_nstep: 21
+  write_fits: true
+  write_npy: true
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: null
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+lightcurve:
+  binsz: 86400.0
+  free_background: false
+  free_params: []
+  free_radius: null
+  free_sources: []
+  make_plots: false
+  max_free_sources: 5
+  multithread: false
+  nbins: null
+  nthread: null
+  outdir: null
+  save_bin_data: true
+  shape_ts_threshold: 16.0
+  systematic: 0.02
+  time_bins: []
+  use_local_ltcube: true
+  use_scaled_srcmap: false
+  write_fits: true
+  write_npy: true
+localize:
+  dtheta_max: 0.5
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  nstep: 5
+  tsmap_fitter: tsmap
+  update: true
+  write_fits: true
+  write_npy: true
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+mc:
+  seed: null
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff: []
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+optimizer:
+  init_lambda: 0.0001
+  max_iter: 100
+  min_fit_quality: 2
+  optimizer: MINUIT
+  retries: 3
+  tol: 0.001
+  verbosity: 0
+plotting:
+  catalogs: []
+  cmap: magma
+  cmap_resid: RdBu_r
+  figsize:
+  - 8.0
+  - 6.0
+  format: png
+  graticule_radii: []
+  interactive: false
+  label_ts_threshold: 0.0
+  loge_bounds: []
+psmap:
+  chatter: 1
+  cmap: ''
+  dpix: -1
+  emax: 1000000.0
+  emin: 100.0
+  fixedradius: -1.0
+  ipix: -1
+  jpix: -1
+  make_plots: false
+  maxpoissoncount: 100.0
+  mmap: ''
+  nbinloge: 20
+  nbinpdf: 50
+  outfile: ''
+  prob_epsilon: 1.0e-07
+  psfpar0: 4.0
+  psfpar0lst: ''
+  psfpar1: 100.0
+  psfpar2: 0.9
+  psfpar3: 0.1
+  scaleaxis: 20.0
+  wmap: ''
+  write_fits: true
+residmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  model: {}
+  use_weights: false
+  write_fits: true
+  write_npy: true
+roiopt:
+  max_free_sources: 5
+  npred_frac: 0.95
+  npred_threshold: 1.0
+  shape_ts_threshold: 25.0
+  skip: []
+sed:
+  bin_index: 2.0
+  cov_scale: 3.0
+  free_background: false
+  free_pars: []
+  free_radius: null
+  make_plots: false
+  ul_confidence: 0.95
+  ul_ts_threshold: 4.0
+  use_local_index: false
+  write_fits: true
+  write_npy: true
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: null
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: null
+  logemin: null
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: null
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+sourcefind:
+  free_params: []
+  max_iter: 5
+  min_separation: 1.0
+  model: {}
+  multithread: false
+  nthread: null
+  sources_per_iter: 4
+  sqrt_ts_threshold: 5.0
+  tsmap_fitter: tsmap
+tscube:
+  cov_scale: -1.0
+  cov_scale_bb: -1.0
+  do_sed: true
+  exclude: []
+  init_lambda: 0.0
+  max_iter: 30
+  model: {}
+  nnorm: 10
+  norm_sigma: 5.0
+  remake_test_source: false
+  st_scan_level: 0
+  tol: 0.001
+  tol_type: 0
+tsmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  max_kernel_radius: 3.0
+  model: {}
+  multithread: false
+  nthread: null
+  write_fits: true
+  write_npy: true
+
+2026-03-22 16:09:03 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 00
+2026-03-22 16:09:03 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:09:03 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+file_suffix: _00
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '00'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 16
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:09:03 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 01
+2026-03-22 16:09:03 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:09:03 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+file_suffix: _01
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '01'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 32
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:09:03 INFO    GTAnalysis.setup(): Running setup.
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.setup(): Running setup for component 00
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): Running gtselect.
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtselect infile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/evfile_00.txt outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits ra=83.63 dec=22.01 rad=14.642135623730951 tmin=239557417.0 tmax=712921417.0 emin=3981.0717055349733 emax=2511886.4315095823 zmin=0.0 zmax=105.0 evclass=256 evtype=16 convtype=-1 phasemin=0.0 phasemax=1.0 evtable="EVENTS" chatter=3 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): This is gtselect version HEAD
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/raw_fermi_data_15years/L2602050502230FC9C93566_PH00.fits
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtselect. Execution time: 0.13 s
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): Running gtmktime.
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtmktime scfile=/home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" filter="DATA_QUAL>0 && LAT_CONFIG==1" roicut=no evfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits evtable="EVENTS" outfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_filtered_00.fits" apply_filter=yes overwrite=no header_obstimes=yes tstart=0.0 tstop=0.0 gtifile="default" chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtmktime. Execution time: 0.08 s
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): Running gtltcube.
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtltcube evfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits" evtable="EVENTS" scfile=/home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits dcostheta=0.025 binsz=1.0 phibins=0 tmin=0.0 tmax=0.0 file_version="1" zmin=0.0 zmax=105.0 chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:09:03 INFO    GTBinnedAnalysis.run_gtapp(): Caught St13runtime_error at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:09:04 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtltcube. Execution time: 0.12 s
+2026-03-22 16:09:04 DEBUG   GTBinnedAnalysis.setup(): Loading LT Cube /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits
+2026-03-22 16:10:53 INFO    GTAnalysis.__init__(): 
+--------------------------------------------------------------------------------
+fermipy version 1.4.0 
+ScienceTools version 2.2.0
+2026-03-22 16:10:53 DEBUG   GTAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+components:
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  selection:
+    evtype: 16
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  selection:
+    evtype: 32
+curvature:
+  Index2: 0.6667
+  free_Index2: false
+data:
+  cacheft1: true
+  evfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+extension:
+  fit_ebin: false
+  fit_position: false
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  make_tsmap: true
+  psf_scale_fn: null
+  reoptimize: false
+  save_model_map: false
+  spatial_model: RadialGaussian
+  sqrt_ts_threshold: null
+  tsmap_fitter: tsmap
+  update: false
+  width: []
+  width_max: 1.0
+  width_min: 0.01
+  width_nstep: 21
+  write_fits: true
+  write_npy: true
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: null
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+lightcurve:
+  binsz: 86400.0
+  free_background: false
+  free_params: []
+  free_radius: null
+  free_sources: []
+  make_plots: false
+  max_free_sources: 5
+  multithread: false
+  nbins: null
+  nthread: null
+  outdir: null
+  save_bin_data: true
+  shape_ts_threshold: 16.0
+  systematic: 0.02
+  time_bins: []
+  use_local_ltcube: true
+  use_scaled_srcmap: false
+  write_fits: true
+  write_npy: true
+localize:
+  dtheta_max: 0.5
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  nstep: 5
+  tsmap_fitter: tsmap
+  update: true
+  write_fits: true
+  write_npy: true
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+mc:
+  seed: null
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff: []
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+optimizer:
+  init_lambda: 0.0001
+  max_iter: 100
+  min_fit_quality: 2
+  optimizer: MINUIT
+  retries: 3
+  tol: 0.001
+  verbosity: 0
+plotting:
+  catalogs: []
+  cmap: magma
+  cmap_resid: RdBu_r
+  figsize:
+  - 8.0
+  - 6.0
+  format: png
+  graticule_radii: []
+  interactive: false
+  label_ts_threshold: 0.0
+  loge_bounds: []
+psmap:
+  chatter: 1
+  cmap: ''
+  dpix: -1
+  emax: 1000000.0
+  emin: 100.0
+  fixedradius: -1.0
+  ipix: -1
+  jpix: -1
+  make_plots: false
+  maxpoissoncount: 100.0
+  mmap: ''
+  nbinloge: 20
+  nbinpdf: 50
+  outfile: ''
+  prob_epsilon: 1.0e-07
+  psfpar0: 4.0
+  psfpar0lst: ''
+  psfpar1: 100.0
+  psfpar2: 0.9
+  psfpar3: 0.1
+  scaleaxis: 20.0
+  wmap: ''
+  write_fits: true
+residmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  model: {}
+  use_weights: false
+  write_fits: true
+  write_npy: true
+roiopt:
+  max_free_sources: 5
+  npred_frac: 0.95
+  npred_threshold: 1.0
+  shape_ts_threshold: 25.0
+  skip: []
+sed:
+  bin_index: 2.0
+  cov_scale: 3.0
+  free_background: false
+  free_pars: []
+  free_radius: null
+  make_plots: false
+  ul_confidence: 0.95
+  ul_ts_threshold: 4.0
+  use_local_index: false
+  write_fits: true
+  write_npy: true
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: null
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: null
+  logemin: null
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: null
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+sourcefind:
+  free_params: []
+  max_iter: 5
+  min_separation: 1.0
+  model: {}
+  multithread: false
+  nthread: null
+  sources_per_iter: 4
+  sqrt_ts_threshold: 5.0
+  tsmap_fitter: tsmap
+tscube:
+  cov_scale: -1.0
+  cov_scale_bb: -1.0
+  do_sed: true
+  exclude: []
+  init_lambda: 0.0
+  max_iter: 30
+  model: {}
+  nnorm: 10
+  norm_sigma: 5.0
+  remake_test_source: false
+  st_scan_level: 0
+  tol: 0.001
+  tol_type: 0
+tsmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  max_kernel_radius: 3.0
+  model: {}
+  multithread: false
+  nthread: null
+  write_fits: true
+  write_npy: true
+
+2026-03-22 16:10:53 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 00
+2026-03-22 16:10:53 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:10:53 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+file_suffix: _00
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '00'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 16
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:10:53 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 01
+2026-03-22 16:10:53 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:10:53 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+file_suffix: _01
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '01'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 32
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:10:53 INFO    GTAnalysis.setup(): Running setup.
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.setup(): Running setup for component 00
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): Running gtselect.
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtselect infile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/evfile_00.txt outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits ra=83.63 dec=22.01 rad=14.642135623730951 tmin=239557417.0 tmax=712921417.0 emin=3981.0717055349733 emax=2511886.4315095823 zmin=0.0 zmax=105.0 evclass=256 evtype=16 convtype=-1 phasemin=0.0 phasemax=1.0 evtable="EVENTS" chatter=3 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): This is gtselect version HEAD
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/raw_fermi_data_15years/L2602050502230FC9C93566_PH00.fits
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtselect. Execution time: 0.06 s
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): Running gtmktime.
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtmktime scfile=/home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" filter="DATA_QUAL>0 && LAT_CONFIG==1" roicut=no evfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits evtable="EVENTS" outfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_filtered_00.fits" apply_filter=yes overwrite=no header_obstimes=yes tstart=0.0 tstop=0.0 gtifile="default" chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtmktime. Execution time: 0.13 s
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): Running gtltcube.
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtltcube evfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits" evtable="EVENTS" scfile=/home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits dcostheta=0.025 binsz=1.0 phibins=0 tmin=0.0 tmax=0.0 file_version="1" zmin=0.0 zmax=105.0 chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): Caught St13runtime_error at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:10:53 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtltcube. Execution time: 0.12 s
+2026-03-22 16:10:53 DEBUG   GTBinnedAnalysis.setup(): Loading LT Cube /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits
+2026-03-22 16:11:48 INFO    GTAnalysis.__init__(): 
+--------------------------------------------------------------------------------
+fermipy version 1.4.0 
+ScienceTools version 2.2.0
+2026-03-22 16:11:48 DEBUG   GTAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+components:
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  selection:
+    evtype: 16
+- data:
+    ltcube: null
+  model:
+    isodiff: $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  selection:
+    evtype: 32
+curvature:
+  Index2: 0.6667
+  free_Index2: false
+data:
+  cacheft1: true
+  evfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+extension:
+  fit_ebin: false
+  fit_position: false
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  make_tsmap: true
+  psf_scale_fn: null
+  reoptimize: false
+  save_model_map: false
+  spatial_model: RadialGaussian
+  sqrt_ts_threshold: null
+  tsmap_fitter: tsmap
+  update: false
+  width: []
+  width_max: 1.0
+  width_min: 0.01
+  width_nstep: 21
+  write_fits: true
+  write_npy: true
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: null
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+lightcurve:
+  binsz: 86400.0
+  free_background: false
+  free_params: []
+  free_radius: null
+  free_sources: []
+  make_plots: false
+  max_free_sources: 5
+  multithread: false
+  nbins: null
+  nthread: null
+  outdir: null
+  save_bin_data: true
+  shape_ts_threshold: 16.0
+  systematic: 0.02
+  time_bins: []
+  use_local_ltcube: true
+  use_scaled_srcmap: false
+  write_fits: true
+  write_npy: true
+localize:
+  dtheta_max: 0.5
+  fix_shape: false
+  free_background: false
+  free_radius: null
+  make_plots: false
+  nstep: 5
+  tsmap_fitter: tsmap
+  update: true
+  write_fits: true
+  write_npy: true
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+mc:
+  seed: null
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff: []
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+optimizer:
+  init_lambda: 0.0001
+  max_iter: 100
+  min_fit_quality: 2
+  optimizer: MINUIT
+  retries: 3
+  tol: 0.001
+  verbosity: 0
+plotting:
+  catalogs: []
+  cmap: magma
+  cmap_resid: RdBu_r
+  figsize:
+  - 8.0
+  - 6.0
+  format: png
+  graticule_radii: []
+  interactive: false
+  label_ts_threshold: 0.0
+  loge_bounds: []
+psmap:
+  chatter: 1
+  cmap: ''
+  dpix: -1
+  emax: 1000000.0
+  emin: 100.0
+  fixedradius: -1.0
+  ipix: -1
+  jpix: -1
+  make_plots: false
+  maxpoissoncount: 100.0
+  mmap: ''
+  nbinloge: 20
+  nbinpdf: 50
+  outfile: ''
+  prob_epsilon: 1.0e-07
+  psfpar0: 4.0
+  psfpar0lst: ''
+  psfpar1: 100.0
+  psfpar2: 0.9
+  psfpar3: 0.1
+  scaleaxis: 20.0
+  wmap: ''
+  write_fits: true
+residmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  model: {}
+  use_weights: false
+  write_fits: true
+  write_npy: true
+roiopt:
+  max_free_sources: 5
+  npred_frac: 0.95
+  npred_threshold: 1.0
+  shape_ts_threshold: 25.0
+  skip: []
+sed:
+  bin_index: 2.0
+  cov_scale: 3.0
+  free_background: false
+  free_pars: []
+  free_radius: null
+  make_plots: false
+  ul_confidence: 0.95
+  ul_ts_threshold: 4.0
+  use_local_index: false
+  write_fits: true
+  write_npy: true
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: null
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: null
+  logemin: null
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: null
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+sourcefind:
+  free_params: []
+  max_iter: 5
+  min_separation: 1.0
+  model: {}
+  multithread: false
+  nthread: null
+  sources_per_iter: 4
+  sqrt_ts_threshold: 5.0
+  tsmap_fitter: tsmap
+tscube:
+  cov_scale: -1.0
+  cov_scale_bb: -1.0
+  do_sed: true
+  exclude: []
+  init_lambda: 0.0
+  max_iter: 30
+  model: {}
+  nnorm: 10
+  norm_sigma: 5.0
+  remake_test_source: false
+  st_scan_level: 0
+  tol: 0.001
+  tol_type: 0
+tsmap:
+  exclude: []
+  loge_bounds: []
+  make_plots: false
+  max_kernel_radius: 3.0
+  model: {}
+  multithread: false
+  nthread: null
+  write_fits: true
+  write_npy: true
+
+2026-03-22 16:11:49 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 00
+2026-03-22 16:11:49 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:11:49 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+file_suffix: _00
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF2_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '00'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 16
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:11:49 DEBUG   GTAnalysis._create_component(): Creating Analysis Component: 01
+2026-03-22 16:11:49 DEBUG   GTBinnedAnalysis.__init__(): Automatically setting selection radius to 14.642135623730951 deg
+2026-03-22 16:11:49 DEBUG   GTBinnedAnalysis.print_config(): Configuration:
+binning:
+  binsperdec: 10.0
+  binsz: 0.1
+  coordsys: CEL
+  enumbins: null
+  hpx_ebin: true
+  hpx_order: 10
+  hpx_ordering_scheme: RING
+  npix: null
+  proj: CAR
+  projtype: WCS
+  roiwidth: 20.0
+data:
+  cacheft1: true
+  evfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/events.txt
+  ltcube: null
+  scfile: /home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits
+file_suffix: _01
+fileio:
+  logfile: out.log
+  outdir: ''
+  outdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$|\.png$|\.pdf$|\.yaml$
+  savefits: true
+  scratchdir: /scratch
+  usescratch: false
+  workdir: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/
+  workdir_regex:
+  - \.fits$|\.fit$|\.xml$|\.npy$
+gtlike:
+  bexpmap: null
+  bexpmap_base: null
+  bexpmap_roi: null
+  bexpmap_roi_base: null
+  convolve: true
+  edisp: true
+  edisp_bins: 0
+  edisp_disable: []
+  expscale: null
+  irfs: P8R3_CLEAN_V3
+  llscan_npts: 20
+  minbinsz: 0.05
+  resample: true
+  rfactor: 2
+  src_expscale: {}
+  srcmap: null
+  srcmap_base: null
+  use_external_srcmap: false
+  use_scaled_srcmap: false
+  wmap: null
+logging:
+  chatter: 3
+  prefix: ''
+  verbosity: 3
+ltcube:
+  binsz: 1.0
+  dcostheta: 0.025
+  phibins: 0
+  use_local_ltcube: false
+model:
+  assoc_xmatch_columns:
+  - 3FGL_Name
+  catalogs: []
+  diffuse: []
+  diffuse_dir: []
+  diffuse_xml: []
+  extdir: null
+  extract_diffuse: false
+  galdiff: []
+  isodiff:
+  - $FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_PSF3_v1.txt
+  limbdiff: []
+  merge_sources: true
+  sources: []
+  src_radius: null
+  src_radius_roi: null
+  src_roiwidth: 30.0
+name: '01'
+selection:
+  convtype: null
+  dec: 22.01
+  emax: 2511886.4315095823
+  emin: 3981.0717055349733
+  evclass: 256
+  evtype: 32
+  filter: DATA_QUAL>0 && LAT_CONFIG==1
+  glat: null
+  glon: null
+  logemax: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    mpmZmZmZGUA=
+  logemin: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMzMzMDEA=
+  phasemax: null
+  phasemin: null
+  ra: 83.63
+  radius: 14.642135623730951
+  roicut: 'no'
+  target: null
+  tmax: 712921417
+  tmin: 239557417
+  zmax: 105.0
+
+2026-03-22 16:11:49 INFO    GTAnalysis.setup(): Running setup.
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.setup(): Running setup for component 00
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): Running gtselect.
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtselect infile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/evfile_00.txt outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits ra=83.63 dec=22.01 rad=14.642135623730951 tmin=239557417.0 tmax=712921417.0 emin=3981.0717055349733 emax=2511886.4315095823 zmin=0.0 zmax=105.0 evclass=256 evtype=16 convtype=-1 phasemin=0.0 phasemax=1.0 evtable="EVENTS" chatter=3 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): This is gtselect version HEAD
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/raw_fermi_data_15years/L2602050502230FC9C93566_PH00.fits
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtselect. Execution time: 0.11 s
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): Running gtmktime.
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtmktime scfile=/home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" filter="DATA_QUAL>0 && LAT_CONFIG==1" roicut=no evfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits evtable="EVENTS" outfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_filtered_00.fits" apply_filter=yes overwrite=no header_obstimes=yes tstart=0.0 tstop=0.0 gtifile="default" chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): Caught N3tip12TipExceptionE at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtmktime. Execution time: 0.10 s
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): Running gtltcube.
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): time -p gtltcube evfile="/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits" evtable="EVENTS" scfile=/home/soamm8ey/Crab-15-years/raw_fermi_data_15years/spacecraft.fits sctable="SC_DATA" outfile=/home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits dcostheta=0.025 binsz=1.0 phibins=0 tmin=0.0 tmax=0.0 file_version="1" zmin=0.0 zmax=105.0 chatter=2 clobber=yes debug=no gui=no mode="ql"
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): Caught St13runtime_error at the top level: File not found: /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ft1_00.fits
+2026-03-22 16:11:49 INFO    GTBinnedAnalysis.run_gtapp(): Finished gtltcube. Execution time: 0.12 s
+2026-03-22 16:11:49 DEBUG   GTBinnedAnalysis.setup(): Loading LT Cube /home/soamm8ey/Crab-15-years/fermipy_data_extractor/ltcube_00.fits
